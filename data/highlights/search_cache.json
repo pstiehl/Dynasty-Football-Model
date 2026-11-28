@@ -16,8 +16,8 @@
     "100 searches asking the same question again."
   ],
   "version": 1,
-  "updated_at": "2026-11-27T19:52:51.163073+00:00",
-  "entry_count": 3228,
+  "updated_at": "2026-11-28T18:44:32.239240+00:00",
+  "entry_count": 3268,
   "entries": {
     "2026:10:1011": {
       "searched_at": "2026-11-20T19:03:00.406146+00:00",
@@ -1661,10 +1661,25 @@
       "video_ids": [],
       "query": "A.T. Perry week 11 2026 highlights"
     },
+    "2026:11:11074": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abraham Beauplan week 11 2026 highlights"
+    },
     "2026:11:1122": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
       "query": "Aaron Brewer week 11 2026 highlights"
+    },
+    "2026:11:11289": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Maddox week 11 2026 highlights"
+    },
+    "2026:11:11492": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Ace Eley week 11 2026 highlights"
     },
     "2026:11:11548": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
@@ -1696,6 +1711,19 @@
       "video_ids": [],
       "query": "Russell Wilson week 11 2026 highlights"
     },
+    "2026:11:12574": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [
+        "BjUvIXwlmHA",
+        "VGuUpk6qTYg"
+      ],
+      "query": "Abdul Carter week 11 2026 highlights"
+    },
+    "2026:11:13148": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Smith week 11 2026 highlights"
+    },
     "2026:11:13309": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -1726,6 +1754,11 @@
       "video_ids": [],
       "query": "Aamil Wagner week 11 2026 highlights"
     },
+    "2026:11:13706": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Hall week 11 2026 highlights"
+    },
     "2026:11:13732": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -1740,6 +1773,16 @@
       "searched_at": "2026-11-24T21:05:13.774990+00:00",
       "video_ids": [],
       "query": "DeAndre Hopkins week 11 2026 highlights"
+    },
+    "2026:11:1450": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Ace Sanders week 11 2026 highlights"
+    },
+    "2026:11:1452": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Hester week 11 2026 highlights"
     },
     "2026:11:1479": {
       "searched_at": "2026-11-24T21:05:13.774990+00:00",
@@ -1762,6 +1805,11 @@
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
       "video_ids": [],
       "query": "A.J. Francis week 11 2026 highlights"
+    },
+    "2026:11:1663": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abry Jones week 11 2026 highlights"
     },
     "2026:11:1674": {
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
@@ -1803,6 +1851,15 @@
       "video_ids": [],
       "query": "Allen Robinson week 11 2026 highlights"
     },
+    "2026:11:2019": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [
+        "3PViurRIA8E",
+        "_bQLLJ-Gn5A",
+        "W8sT3j95g-U"
+      ],
+      "query": "Aaron Murray week 11 2026 highlights"
+    },
     "2026:11:2028": {
       "searched_at": "2026-11-24T21:05:13.774990+00:00",
       "video_ids": [
@@ -1833,6 +1890,11 @@
         "sl9gHB7e_S4"
       ],
       "query": "Brandin Cooks week 11 2026 highlights"
+    },
+    "2026:11:2259": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Lynch week 11 2026 highlights"
     },
     "2026:11:2306": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
@@ -1908,6 +1970,11 @@
       "video_ids": [],
       "query": "Darren Waller week 11 2026 highlights"
     },
+    "2026:11:2507": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Ripkowski week 11 2026 highlights"
+    },
     "2026:11:2545": {
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
       "video_ids": [],
@@ -1927,6 +1994,11 @@
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
       "video_ids": [],
       "query": "A.J. Hawk week 11 2026 highlights"
+    },
+    "2026:11:2698": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abou Toure week 11 2026 highlights"
     },
     "2026:11:2711": {
       "searched_at": "2026-11-25T00:21:31.908398+00:00",
@@ -1948,10 +2020,20 @@
       "video_ids": [],
       "query": "Eric Tomlinson week 11 2026 highlights"
     },
+    "2026:11:28": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Ross week 11 2026 highlights"
+    },
     "2026:11:3048": {
       "searched_at": "2026-11-25T20:27:52.821395+00:00",
       "video_ids": [],
       "query": "Chris Manhertz week 11 2026 highlights"
+    },
+    "2026:11:3149": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Grymes week 11 2026 highlights"
     },
     "2026:11:3155": {
       "searched_at": "2026-11-25T20:27:52.821395+00:00",
@@ -2037,6 +2119,11 @@
       "video_ids": [],
       "query": "Aaron Burbridge week 11 2026 highlights"
     },
+    "2026:11:3377": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Wallace week 11 2026 highlights"
+    },
     "2026:11:3423": {
       "searched_at": "2026-11-25T20:27:52.821395+00:00",
       "video_ids": [],
@@ -2046,6 +2133,16 @@
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
       "video_ids": [],
       "query": "Alex Erickson week 11 2026 highlights"
+    },
+    "2026:11:3471": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Green week 11 2026 highlights"
+    },
+    "2026:11:3631": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Neary week 11 2026 highlights"
     },
     "2026:11:3634": {
       "searched_at": "2026-11-25T00:21:31.908398+00:00",
@@ -2254,6 +2351,11 @@
       "video_ids": [],
       "query": "Taysom Hill week 11 2026 highlights"
     },
+    "2026:11:4384": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Peck week 11 2026 highlights"
+    },
     "2026:11:4435": {
       "searched_at": "2026-11-25T20:27:52.821395+00:00",
       "video_ids": [],
@@ -2274,6 +2376,11 @@
       "video_ids": [],
       "query": "Nick Mullens week 11 2026 highlights"
     },
+    "2026:11:4487": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Taylor week 11 2026 highlights"
+    },
     "2026:11:4498": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -2293,6 +2400,11 @@
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
       "query": "Aaron Bailey week 11 2026 highlights"
+    },
+    "2026:11:4687": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abner Logan week 11 2026 highlights"
     },
     "2026:11:4718": {
       "searched_at": "2026-11-25T00:21:31.908398+00:00",
@@ -2481,6 +2593,11 @@
       "video_ids": [],
       "query": "Trent Sherfield week 11 2026 highlights"
     },
+    "2026:11:516": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Hernandez week 11 2026 highlights"
+    },
     "2026:11:5160": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -2541,6 +2658,11 @@
       "video_ids": [],
       "query": "Tanner Hudson week 11 2026 highlights"
     },
+    "2026:11:5636": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abdullah Anderson week 11 2026 highlights"
+    },
     "2026:11:5656": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -2551,10 +2673,20 @@
       "video_ids": [],
       "query": "A.J. Moore week 11 2026 highlights"
     },
+    "2026:11:5668": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Stinnie week 11 2026 highlights"
+    },
     "2026:11:5695": {
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
       "video_ids": [],
       "query": "Brandon Powell week 11 2026 highlights"
+    },
+    "2026:11:5772": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Lacombe week 11 2026 highlights"
     },
     "2026:11:5773": {
       "searched_at": "2026-11-25T00:21:31.908398+00:00",
@@ -2574,6 +2706,16 @@
       ],
       "query": "A.J. Brown week 11 2026 highlights"
     },
+    "2026:11:6187": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aca'Cedric Ware week 11 2026 highlights"
+    },
+    "2026:11:6242": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Wade week 11 2026 highlights"
+    },
     "2026:11:6373": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -2584,6 +2726,11 @@
       "video_ids": [],
       "query": "Aaron Adeoye week 11 2026 highlights"
     },
+    "2026:11:6572": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Monteiro week 11 2026 highlights"
+    },
     "2026:11:6580": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -2593,6 +2740,16 @@
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
       "query": "A.J. Ouellette week 11 2026 highlights"
+    },
+    "2026:11:6675": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abraham Wallace week 11 2026 highlights"
+    },
+    "2026:11:6709": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abdul Beecham week 11 2026 highlights"
     },
     "2026:11:6802": {
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
@@ -2619,6 +2776,11 @@
       "video_ids": [],
       "query": "A.J. Hines week 11 2026 highlights"
     },
+    "2026:11:7091": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Parker week 11 2026 highlights"
+    },
     "2026:11:7194": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
@@ -2629,20 +2791,50 @@
       "video_ids": [],
       "query": "Aaron Brewer week 11 2026 highlights"
     },
+    "2026:11:7512": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Smith week 11 2026 highlights"
+    },
+    "2026:11:7519": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Patrick week 11 2026 highlights"
+    },
     "2026:11:7654": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
       "query": "Aaron Banks week 11 2026 highlights"
+    },
+    "2026:11:7668": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Robinson week 11 2026 highlights"
     },
     "2026:11:7918": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
       "query": "A.J. Rose week 11 2026 highlights"
     },
+    "2026:11:800": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Williams week 11 2026 highlights"
+    },
     "2026:11:8032": {
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
       "query": "Aaron Donkor week 11 2026 highlights"
+    },
+    "2026:11:8080": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aashari Crosswell week 11 2026 highlights"
+    },
+    "2026:11:8190": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abram Smith week 11 2026 highlights"
     },
     "2026:11:827": {
       "searched_at": "2026-11-24T21:05:13.774990+00:00",
@@ -2664,6 +2856,11 @@
       "video_ids": [],
       "query": "A.Hansford Hansford week 11 2026 highlights"
     },
+    "2026:11:8457": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abraham Lucas week 11 2026 highlights"
+    },
     "2026:11:8505": {
       "searched_at": "2026-11-26T20:04:10.865035+00:00",
       "video_ids": [],
@@ -2673,6 +2870,16 @@
       "searched_at": "2026-11-27T19:52:51.163073+00:00",
       "video_ids": [],
       "query": "A.J. Thomas week 11 2026 highlights"
+    },
+    "2026:11:8809": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Aaron Shampklin week 11 2026 highlights"
+    },
+    "2026:11:8877": {
+      "searched_at": "2026-11-28T18:44:32.239240+00:00",
+      "video_ids": [],
+      "query": "Abu Daramy-Swaray week 11 2026 highlights"
     },
     "2026:1:1166": {
       "searched_at": "2026-09-21T18:28:20.608070+00:00",
