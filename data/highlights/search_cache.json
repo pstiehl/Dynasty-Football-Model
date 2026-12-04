@@ -16,8 +16,8 @@
     "100 searches asking the same question again."
   ],
   "version": 1,
-  "updated_at": "2026-12-03T13:13:38.696720+00:00",
-  "entry_count": 3468,
+  "updated_at": "2026-12-04T19:42:00.063411+00:00",
+  "entry_count": 3508,
   "entries": {
     "2026:10:1011": {
       "searched_at": "2026-11-20T19:03:00.406146+00:00",
@@ -3324,6 +3324,11 @@
       "video_ids": [],
       "query": "Russell Wilson week 12 2026 highlights"
     },
+    "2026:12:13384": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Haulcy week 12 2026 highlights"
+    },
     "2026:12:1339": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
       "video_ids": [],
@@ -3348,6 +3353,16 @@
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
       "video_ids": [],
       "query": "Cordarrelle Patterson week 12 2026 highlights"
+    },
+    "2026:12:1646": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Francis week 12 2026 highlights"
+    },
+    "2026:12:1674": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Bouye week 12 2026 highlights"
     },
     "2026:12:1689": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
@@ -3424,6 +3439,16 @@
       "video_ids": [],
       "query": "Nelson Agholor week 12 2026 highlights"
     },
+    "2026:12:2334": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Phillip Dorsett week 12 2026 highlights"
+    },
+    "2026:12:2372": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Cann week 12 2026 highlights"
+    },
     "2026:12:2374": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
       "video_ids": [],
@@ -3449,15 +3474,35 @@
       "video_ids": [],
       "query": "Stefon Diggs week 12 2026 highlights"
     },
+    "2026:12:2460": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "C.J. Uzomah week 12 2026 highlights"
+    },
+    "2026:12:2503": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Derby week 12 2026 highlights"
+    },
     "2026:12:2505": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
       "video_ids": [],
       "query": "Darren Waller week 12 2026 highlights"
     },
+    "2026:12:2545": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Geoff Swaim week 12 2026 highlights"
+    },
     "2026:12:2549": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
       "video_ids": [],
       "query": "Trevor Siemian week 12 2026 highlights"
+    },
+    "2026:12:261": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Hawk week 12 2026 highlights"
     },
     "2026:12:2711": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
@@ -3509,6 +3554,11 @@
       "video_ids": [],
       "query": "Austin Hooper week 12 2026 highlights"
     },
+    "2026:12:3218": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A'Shawn Robinson week 12 2026 highlights"
+    },
     "2026:12:3225": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
       "video_ids": [],
@@ -3544,10 +3594,30 @@
       "video_ids": [],
       "query": "Tyreek Hill week 12 2026 highlights"
     },
+    "2026:12:3357": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Brandon Allen week 12 2026 highlights"
+    },
+    "2026:12:3362": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Jeff Driskel week 12 2026 highlights"
+    },
     "2026:12:3423": {
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
       "video_ids": [],
       "query": "Robbie Chosen week 12 2026 highlights"
+    },
+    "2026:12:3433": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Alex Erickson week 12 2026 highlights"
+    },
+    "2026:12:3758": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Hendy week 12 2026 highlights"
     },
     "2026:12:3976": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
@@ -3674,6 +3744,16 @@
       "video_ids": [],
       "query": "Eric Saubert week 12 2026 highlights"
     },
+    "2026:12:4197": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Isaiah McKenzie week 12 2026 highlights"
+    },
+    "2026:12:4198": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Jamal Agnew week 12 2026 highlights"
+    },
     "2026:12:421": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
       "video_ids": [
@@ -3681,6 +3761,11 @@
         "HIWRkKobHlw"
       ],
       "query": "Matthew Stafford week 12 2026 highlights"
+    },
+    "2026:12:4218": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Trent Taylor week 12 2026 highlights"
     },
     "2026:12:4219": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
@@ -3701,6 +3786,11 @@
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
       "video_ids": [],
       "query": "Johnny Mundt week 12 2026 highlights"
+    },
+    "2026:12:4319": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Zach Pascal week 12 2026 highlights"
     },
     "2026:12:4351": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
@@ -3764,6 +3854,11 @@
       "video_ids": [],
       "query": "Lamar Jackson week 12 2026 highlights"
     },
+    "2026:12:4912": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Hughes week 12 2026 highlights"
+    },
     "2026:12:4950": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
       "video_ids": [],
@@ -3793,6 +3888,21 @@
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
       "video_ids": [],
       "query": "Mike Gesicki week 12 2026 highlights"
+    },
+    "2026:12:4995": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Ian Thomas week 12 2026 highlights"
+    },
+    "2026:12:5000": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Chase Edmonds week 12 2026 highlights"
+    },
+    "2026:12:5008": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Durham Smythe week 12 2026 highlights"
     },
     "2026:12:5010": {
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
@@ -3824,6 +3934,11 @@
       "video_ids": [],
       "query": "Jordan Akins week 12 2026 highlights"
     },
+    "2026:12:5046": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Royce Freeman week 12 2026 highlights"
+    },
     "2026:12:5076": {
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
       "video_ids": [],
@@ -3849,6 +3964,11 @@
       "video_ids": [],
       "query": "Ray-Ray McCloud week 12 2026 highlights"
     },
+    "2026:12:5101": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Deon Cain week 12 2026 highlights"
+    },
     "2026:12:5110": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
       "video_ids": [],
@@ -3858,6 +3978,11 @@
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
       "video_ids": [],
       "query": "Braxton Berrios week 12 2026 highlights"
+    },
+    "2026:12:5122": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Boston Scott week 12 2026 highlights"
     },
     "2026:12:5127": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
@@ -3869,15 +3994,30 @@
       "video_ids": [],
       "query": "Logan Woodside week 12 2026 highlights"
     },
+    "2026:12:5134": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Keith Kirkwood week 12 2026 highlights"
+    },
     "2026:12:5154": {
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
       "video_ids": [],
       "query": "Trent Sherfield week 12 2026 highlights"
     },
+    "2026:12:5160": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Howard week 12 2026 highlights"
+    },
     "2026:12:5185": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
       "video_ids": [],
       "query": "Allen Lazard week 12 2026 highlights"
+    },
+    "2026:12:5209": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Mike Boone week 12 2026 highlights"
     },
     "2026:12:5248": {
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
@@ -3894,15 +4034,35 @@
       "video_ids": [],
       "query": "Jeff Wilson week 12 2026 highlights"
     },
+    "2026:12:5285": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Ross Dwelley week 12 2026 highlights"
+    },
+    "2026:12:5323": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Equanimeous St. Brown week 12 2026 highlights"
+    },
     "2026:12:5347": {
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
       "video_ids": [],
       "query": "Nyheim Miller-Hines week 12 2026 highlights"
     },
+    "2026:12:5374": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Justin Watson week 12 2026 highlights"
+    },
     "2026:12:5409": {
       "searched_at": "2026-12-03T13:13:38.696720+00:00",
       "video_ids": [],
       "query": "Tanner Hudson week 12 2026 highlights"
+    },
+    "2026:12:5695": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "Brandon Powell week 12 2026 highlights"
     },
     "2026:12:5773": {
       "searched_at": "2026-12-02T13:33:03.472525+00:00",
@@ -3914,6 +4074,31 @@
       "video_ids": [],
       "query": "Malik Turner week 12 2026 highlights"
     },
+    "2026:12:5859": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Brown week 12 2026 highlights"
+    },
+    "2026:12:6802": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Epenesa week 12 2026 highlights"
+    },
+    "2026:12:6828": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Dillon week 12 2026 highlights"
+    },
+    "2026:12:6876": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Green week 12 2026 highlights"
+    },
+    "2026:12:7074": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Hines week 12 2026 highlights"
+    },
     "2026:12:827": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
       "video_ids": [],
@@ -3923,6 +4108,21 @@
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
       "video_ids": [],
       "query": "Andy Dalton week 12 2026 highlights"
+    },
+    "2026:12:830": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Green week 12 2026 highlights"
+    },
+    "2026:12:8320": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.Hansford Hansford week 12 2026 highlights"
+    },
+    "2026:12:8505": {
+      "searched_at": "2026-12-04T19:42:00.063411+00:00",
+      "video_ids": [],
+      "query": "A.J. Arcuri week 12 2026 highlights"
     },
     "2026:12:96": {
       "searched_at": "2026-12-02T08:36:38.045345+00:00",
