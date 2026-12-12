@@ -16,8 +16,8 @@
     "100 searches asking the same question again."
   ],
   "version": 1,
-  "updated_at": "2026-12-11T04:15:41.130238+00:00",
-  "entry_count": 3788,
+  "updated_at": "2026-12-12T04:02:32.787815+00:00",
+  "entry_count": 3828,
   "entries": {
     "2026:10:1011": {
       "searched_at": "2026-11-20T19:03:00.406146+00:00",
@@ -4761,12 +4761,57 @@
       ],
       "query": "Aaron Rodgers week 12 2026 highlights"
     },
+    "2026:13:1011": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.Q. Shipley week 13 2026 highlights"
+    },
+    "2026:13:10863": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.T. Perry week 13 2026 highlights"
+    },
+    "2026:13:1122": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Brewer week 13 2026 highlights"
+    },
+    "2026:13:11548": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Dykes week 13 2026 highlights"
+    },
+    "2026:13:12049": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Beasley week 13 2026 highlights"
+    },
+    "2026:13:12060": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Casey week 13 2026 highlights"
+    },
+    "2026:13:12305": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Frost week 13 2026 highlights"
+    },
+    "2026:13:12330": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Brule week 13 2026 highlights"
+    },
     "2026:13:1234": {
       "searched_at": "2026-12-08T22:18:35.229676+00:00",
       "video_ids": [
         "-BAquY73Qdc"
       ],
       "query": "Russell Wilson week 13 2026 highlights"
+    },
+    "2026:13:13309": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Anderson week 13 2026 highlights"
     },
     "2026:13:13384": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
@@ -4783,6 +4828,21 @@
       "video_ids": [],
       "query": "Robert Woods week 13 2026 highlights"
     },
+    "2026:13:1365": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Dobson week 13 2026 highlights"
+    },
+    "2026:13:13683": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aamil Wagner week 13 2026 highlights"
+    },
+    "2026:13:13706": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Hall week 13 2026 highlights"
+    },
     "2026:13:1373": {
       "searched_at": "2026-12-08T22:18:35.229676+00:00",
       "video_ids": [
@@ -4790,10 +4850,25 @@
       ],
       "query": "Geno Smith week 13 2026 highlights"
     },
+    "2026:13:13732": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Graves week 13 2026 highlights"
+    },
+    "2026:13:13740": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aamaris Brown week 13 2026 highlights"
+    },
     "2026:13:1426": {
       "searched_at": "2026-12-08T22:18:35.229676+00:00",
       "video_ids": [],
       "query": "DeAndre Hopkins week 13 2026 highlights"
+    },
+    "2026:13:1452": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Hester week 13 2026 highlights"
     },
     "2026:13:1535": {
       "searched_at": "2026-12-09T01:38:43.208885+00:00",
@@ -4840,6 +4915,11 @@
       "video_ids": [],
       "query": "Joe Flacco week 13 2026 highlights"
     },
+    "2026:13:1982": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Colvin week 13 2026 highlights"
+    },
     "2026:13:1992": {
       "searched_at": "2026-12-09T01:38:43.208885+00:00",
       "video_ids": [],
@@ -4869,6 +4949,11 @@
       "searched_at": "2026-12-09T01:38:43.208885+00:00",
       "video_ids": [],
       "query": "Brandin Cooks week 13 2026 highlights"
+    },
+    "2026:13:2227": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Donald week 13 2026 highlights"
     },
     "2026:13:2309": {
       "searched_at": "2026-12-08T22:18:35.229676+00:00",
@@ -4930,6 +5015,11 @@
       "video_ids": [],
       "query": "Trevor Siemian week 13 2026 highlights"
     },
+    "2026:13:2558": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.J. Tarpley week 13 2026 highlights"
+    },
     "2026:13:261": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
@@ -4959,6 +5049,11 @@
       "searched_at": "2026-12-10T01:22:24.036956+00:00",
       "video_ids": [],
       "query": "Chris Manhertz week 13 2026 highlights"
+    },
+    "2026:13:3149": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Grymes week 13 2026 highlights"
     },
     "2026:13:3155": {
       "searched_at": "2026-12-10T01:22:24.036956+00:00",
@@ -5056,6 +5151,11 @@
       "video_ids": [],
       "query": "Jeff Driskel week 13 2026 highlights"
     },
+    "2026:13:3368": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Burbridge week 13 2026 highlights"
+    },
     "2026:13:3423": {
       "searched_at": "2026-12-10T01:22:24.036956+00:00",
       "video_ids": [],
@@ -5066,10 +5166,20 @@
       "video_ids": [],
       "query": "Alex Erickson week 13 2026 highlights"
     },
+    "2026:13:3471": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Green week 13 2026 highlights"
+    },
     "2026:13:3758": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
       "query": "A.J. Hendy week 13 2026 highlights"
+    },
+    "2026:13:3844": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Epps week 13 2026 highlights"
     },
     "2026:13:3976": {
       "searched_at": "2026-12-08T22:18:35.229676+00:00",
@@ -5261,6 +5371,11 @@
       ],
       "query": "Nick Mullens week 13 2026 highlights"
     },
+    "2026:13:4498": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aarion Penton week 13 2026 highlights"
+    },
     "2026:13:4574": {
       "searched_at": "2026-12-09T01:38:43.208885+00:00",
       "video_ids": [],
@@ -5270,6 +5385,11 @@
       "searched_at": "2026-12-10T01:22:24.036956+00:00",
       "video_ids": [],
       "query": "Robert Tonyan week 13 2026 highlights"
+    },
+    "2026:13:4683": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Bailey week 13 2026 highlights"
     },
     "2026:13:4718": {
       "searched_at": "2026-12-09T01:38:43.208885+00:00",
@@ -5456,10 +5576,20 @@
       "video_ids": [],
       "query": "Trent Sherfield week 13 2026 highlights"
     },
+    "2026:13:516": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Hernandez week 13 2026 highlights"
+    },
     "2026:13:5160": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
       "query": "A.J. Howard week 13 2026 highlights"
+    },
+    "2026:13:5177": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Davis week 13 2026 highlights"
     },
     "2026:13:5185": {
       "searched_at": "2026-12-09T01:38:43.208885+00:00",
@@ -5511,6 +5641,16 @@
       "video_ids": [],
       "query": "Tanner Hudson week 13 2026 highlights"
     },
+    "2026:13:5656": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Evans week 13 2026 highlights"
+    },
+    "2026:13:5662": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.J. Moore week 13 2026 highlights"
+    },
     "2026:13:5695": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
@@ -5531,6 +5671,26 @@
       "video_ids": [],
       "query": "A.J. Brown week 13 2026 highlights"
     },
+    "2026:13:6373": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.J. Richardson week 13 2026 highlights"
+    },
+    "2026:13:6544": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Adeoye week 13 2026 highlights"
+    },
+    "2026:13:6580": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.T. Hall week 13 2026 highlights"
+    },
+    "2026:13:6664": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.J. Ouellette week 13 2026 highlights"
+    },
     "2026:13:6802": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
@@ -5541,15 +5701,50 @@
       "video_ids": [],
       "query": "A.J. Dillon week 13 2026 highlights"
     },
+    "2026:13:6836": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.J. Terrell Jr. week 13 2026 highlights"
+    },
     "2026:13:6876": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
       "query": "A.J. Green week 13 2026 highlights"
     },
+    "2026:13:6967": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Fuller week 13 2026 highlights"
+    },
     "2026:13:7074": {
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
       "query": "A.J. Hines week 13 2026 highlights"
+    },
+    "2026:13:7194": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Crawford week 13 2026 highlights"
+    },
+    "2026:13:7440": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Brewer week 13 2026 highlights"
+    },
+    "2026:13:7654": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Banks week 13 2026 highlights"
+    },
+    "2026:13:7918": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.J. Rose week 13 2026 highlights"
+    },
+    "2026:13:8032": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "Aaron Donkor week 13 2026 highlights"
     },
     "2026:13:827": {
       "searched_at": "2026-12-08T22:18:35.229676+00:00",
@@ -5570,6 +5765,11 @@
       "searched_at": "2026-12-11T04:15:41.130238+00:00",
       "video_ids": [],
       "query": "A.J. Arcuri week 13 2026 highlights"
+    },
+    "2026:13:8719": {
+      "searched_at": "2026-12-12T04:02:32.787815+00:00",
+      "video_ids": [],
+      "query": "A.J. Thomas week 13 2026 highlights"
     },
     "2026:13:96": {
       "searched_at": "2026-12-08T22:18:35.229676+00:00",
