@@ -16,8 +16,8 @@
     "100 searches asking the same question again."
   ],
   "version": 1,
-  "updated_at": "2026-12-14T02:25:34.092563+00:00",
-  "entry_count": 3908,
+  "updated_at": "2026-12-15T08:23:27.692042+00:00",
+  "entry_count": 3948,
   "entries": {
     "2026:10:1011": {
       "searched_at": "2026-11-20T19:03:00.406146+00:00",
@@ -6178,6 +6178,221 @@
       "searched_at": "2026-12-14T02:25:34.092563+00:00",
       "video_ids": [],
       "query": "Adrian Clayborn week 13 2026 highlights"
+    },
+    "2026:14:1234": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Russell Wilson week 14 2026 highlights"
+    },
+    "2026:14:1426": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "DeAndre Hopkins week 14 2026 highlights"
+    },
+    "2026:14:1479": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Keenan Allen week 14 2026 highlights"
+    },
+    "2026:14:1689": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Adam Thielen week 14 2026 highlights"
+    },
+    "2026:14:19": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [
+        "fWlC5dH_c9g"
+      ],
+      "query": "Joe Flacco week 14 2026 highlights"
+    },
+    "2026:14:2028": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Derek Carr week 14 2026 highlights"
+    },
+    "2026:14:2078": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [
+        "jm9rrmnnr8Y"
+      ],
+      "query": "Odell Beckham Jr. week 14 2026 highlights"
+    },
+    "2026:14:2133": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Davante Adams week 14 2026 highlights"
+    },
+    "2026:14:2152": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Teddy Bridgewater week 14 2026 highlights"
+    },
+    "2026:14:2306": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Jameis Winston week 14 2026 highlights"
+    },
+    "2026:14:2307": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Marcus Mariota week 14 2026 highlights"
+    },
+    "2026:14:2309": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Amari Cooper week 14 2026 highlights"
+    },
+    "2026:14:2374": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Tyler Lockett week 14 2026 highlights"
+    },
+    "2026:14:3161": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Carson Wentz week 14 2026 highlights"
+    },
+    "2026:14:3164": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Ezekiel Elliott week 14 2026 highlights"
+    },
+    "2026:14:3198": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Derrick Henry week 14 2026 highlights"
+    },
+    "2026:14:3200": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Sterling Shepard week 14 2026 highlights"
+    },
+    "2026:14:3225": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Tyler Boyd week 14 2026 highlights"
+    },
+    "2026:14:3257": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Jacoby Brissett week 14 2026 highlights"
+    },
+    "2026:14:3294": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Dak Prescott week 14 2026 highlights"
+    },
+    "2026:14:331": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Philip Rivers week 14 2026 highlights"
+    },
+    "2026:14:3321": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [
+        "4bppv_oT0l4",
+        "u2r89Hy2htU"
+      ],
+      "query": "Tyreek Hill week 14 2026 highlights"
+    },
+    "2026:14:3976": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Mitchell Trubisky week 14 2026 highlights"
+    },
+    "2026:14:4017": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [
+        "9IguoqJnR88"
+      ],
+      "query": "Deshaun Watson week 14 2026 highlights"
+    },
+    "2026:14:4018": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [
+        "bc0xZUUhSbY",
+        "25YTUBIspLA",
+        "EGPUFxbfLkA"
+      ],
+      "query": "Joe Mixon week 14 2026 highlights"
+    },
+    "2026:14:4033": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "David Njoku week 14 2026 highlights"
+    },
+    "2026:14:4035": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Alvin Kamara week 14 2026 highlights"
+    },
+    "2026:14:4037": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Chris Godwin Jr. week 14 2026 highlights"
+    },
+    "2026:14:4039": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Cooper Kupp week 14 2026 highlights"
+    },
+    "2026:14:4040": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "JuJu Smith-Schuster week 14 2026 highlights"
+    },
+    "2026:14:4098": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Kareem Hunt week 14 2026 highlights"
+    },
+    "2026:14:4137": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "James Conner week 14 2026 highlights"
+    },
+    "2026:14:4881": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Lamar Jackson week 14 2026 highlights"
+    },
+    "2026:14:4950": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Christian Kirk week 14 2026 highlights"
+    },
+    "2026:14:4972": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Mason Rudolph week 14 2026 highlights"
+    },
+    "2026:14:4981": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Calvin Ridley week 14 2026 highlights"
+    },
+    "2026:14:4988": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Nick Chubb week 14 2026 highlights"
+    },
+    "2026:14:5012": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Mark Andrews week 14 2026 highlights"
+    },
+    "2026:14:827": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [],
+      "query": "Tyrod Taylor week 14 2026 highlights"
+    },
+    "2026:14:96": {
+      "searched_at": "2026-12-15T08:23:27.692042+00:00",
+      "video_ids": [
+        "dBQE6CPg3s0"
+      ],
+      "query": "Aaron Rodgers week 14 2026 highlights"
     },
     "2026:1:1166": {
       "searched_at": "2026-09-21T18:28:20.608070+00:00",
