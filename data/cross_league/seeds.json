@@ -1146,6 +1146,13 @@
       "note": "discovered at hop 1 via ATM2016; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312001101171544064",
+      "name": "4th and 20 ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Hotstew; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312001155231936512",
       "name": "Hanson Dynasty ",
       "added_by": "crawl",
@@ -4058,6 +4065,13 @@
       "note": "discovered at hop 1 via ostrike1819; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312067557343133696",
+      "name": "Transparent League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312067596505346048",
       "name": "The National State League ",
       "added_by": "crawl",
@@ -4133,6 +4147,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-23T22:29:28+00:00",
       "note": "discovered at hop 1 via ericschneider; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312068874182594560",
+      "name": "Responsible Rebuilders",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via adamd16; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312068967430377472",
@@ -4476,6 +4497,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-12T20:09:48+00:00",
       "note": "discovered at hop 1 via damareno; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312072759290916864",
+      "name": "A New Start(up)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312072774256177152",
@@ -5290,6 +5318,13 @@
       "note": "discovered at hop 1 via erenfroe; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312078576819933184",
+      "name": "10 man dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312078721821212672",
       "name": "CFFL",
       "added_by": "crawl",
@@ -5661,6 +5696,13 @@
       "note": "discovered at hop 1 via evanlom; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312081594546151424",
+      "name": "TV league",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312081639802703872",
       "name": "Junkies",
       "added_by": "crawl",
@@ -5806,6 +5848,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-13T17:59:22+00:00",
       "note": "discovered at hop 1 via jonahf82; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312082808780369920",
+      "name": "Additon by Subtraction",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312082830842425344",
@@ -5981,6 +6030,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-23T22:29:28+00:00",
       "note": "discovered at hop 1 via TLEW904; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312083946606964736",
+      "name": "Empire Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312083993268588544",
@@ -6191,6 +6247,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-24T14:18:56+00:00",
       "note": "discovered at hop 1 via christianming13; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312085047318151168",
+      "name": "It\u2019s NOT an Addiction",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312085124099096576",
@@ -7026,6 +7089,13 @@
       "note": "discovered at hop 1 via Dsquad04; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312090406233600000",
+      "name": "Sweats ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312090519467220992",
       "name": "The Last Dance",
       "added_by": "crawl",
@@ -7241,6 +7311,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-29T20:24:12+00:00",
       "note": "discovered at hop 1 via madtatter; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312092175235821568",
+      "name": "The Line of Scrimmage",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312092228822269952",
@@ -7824,6 +7901,13 @@
       "note": "discovered at hop 1 via FantasyChamp71; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312096415735910400",
+      "name": "Final Dynasty (1QB)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312096626583568384",
       "name": "King RB \ud83d\udc51",
       "added_by": "crawl",
@@ -8034,6 +8118,13 @@
       "note": "discovered at hop 1 via lewishall; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312097737537249280",
+      "name": "A dynasty league ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312097759368605696",
       "name": "The Andy Dalton Experience",
       "added_by": "crawl",
@@ -8116,6 +8207,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-22T18:16:51+00:00",
       "note": "discovered at hop 1 via Grevas; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312098171890962432",
+      "name": "You're In For Life Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via MikeVerzani; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312098218229649408",
@@ -8305,6 +8403,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-10T18:30:30+00:00",
       "note": "discovered at hop 1 via jgray8806; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312099420573024256",
+      "name": "Magenta Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312099515326554112",
@@ -8529,6 +8634,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-21T15:52:15+00:00",
       "note": "discovered at hop 1 via WomanLover007; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312100646232559616",
+      "name": "Larry Bird\u2019s Bird House ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312100673520693248",
@@ -8816,6 +8928,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-12T20:09:48+00:00",
       "note": "discovered at hop 1 via davidmchgn; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312102553843937280",
+      "name": "Hoosier Daddy",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312102613113634816",
@@ -9411,6 +9530,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-14T02:22:53+00:00",
       "note": "discovered at hop 1 via RjFproductionz; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312107555790524416",
+      "name": "Fantasy Junkies ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LukeS92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312107600237563904",
@@ -10302,6 +10428,13 @@
       "note": "discovered at hop 1 via Rumorrr; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312112674716270592",
+      "name": "Maciano\u2019s Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312112693116665856",
       "name": "Waste Managment Dynasty",
       "added_by": "crawl",
@@ -10470,6 +10603,13 @@
       "note": "discovered at hop 1 via 2GunzTanner; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312113606480891904",
+      "name": "WFB Dynasty Ledgends",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via michaelrat; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312113632523358208",
       "name": "MT GANG",
       "added_by": "crawl",
@@ -10496,6 +10636,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-18T14:21:17+00:00",
       "note": "discovered at hop 1 via juliapapworth; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312113777025511424",
+      "name": "JFD/JPD Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312113801578950656",
@@ -10582,6 +10729,13 @@
       "note": "discovered at hop 1 via brettwaldvogel; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312114449309503488",
+      "name": "Champions\u2019 Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312114450710413312",
       "name": "I have the Power",
       "added_by": "crawl",
@@ -10617,6 +10771,13 @@
       "note": "discovered at hop 1 via TEL67; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312114549750534144",
+      "name": "The Sharps",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312114551134654464",
       "name": "TBD ",
       "added_by": "crawl",
@@ -10631,11 +10792,25 @@
       "note": "discovered at hop 1 via EddieMoney; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312114607002759168",
+      "name": "A Random Ass Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312114629714903040",
       "name": "NFFL 1",
       "added_by": "crawl",
       "added_at": "2026-09-29T20:24:12+00:00",
       "note": "discovered at hop 1 via madtatter; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312114667908272128",
+      "name": "Cash Rules Everything Around Me",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312114706915291136",
@@ -10650,6 +10825,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-16T20:51:08+00:00",
       "note": "discovered at hop 1 via St1llStr33ts; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312114719653392384",
+      "name": "The Sickos Committee",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312114827564441600",
@@ -11639,6 +11821,13 @@
       "note": "discovered at hop 1 via claytongassner; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312121565785133056",
+      "name": "Fuck it, We Ball ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312121669816430592",
       "name": "TheExpanse ",
       "added_by": "crawl",
@@ -11903,6 +12092,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-08T00:22:02+00:00",
       "note": "discovered at hop 1 via Plittle88; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312123705056333824",
+      "name": "No Fun League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ThatDudeMarlon; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312123749121687552",
@@ -13296,6 +13492,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-21T19:49:25+00:00",
       "note": "discovered at hop 1 via BigNasty81; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312132233158463488",
+      "name": "The Degenerate Rebuilders",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via adamd16; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312132400473468928",
@@ -15615,6 +15818,13 @@
       "note": "discovered at hop 1 via loudog2788; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312150198197157888",
+      "name": "The Sack Exchange",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Hotstew; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312150237632008192",
       "name": "PasePantallaD5",
       "added_by": "crawl",
@@ -16586,6 +16796,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-12T18:44:12+00:00",
       "note": "discovered at hop 1 via jlouie1588; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312159722643685376",
+      "name": "Top Traders 6 Empire X",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via kiffinfalls; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312159985681076224",
@@ -17862,6 +18079,13 @@
       "note": "discovered at hop 1 via NaughtyBeevers; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312174913154486272",
+      "name": "Top Traders 9 Empire x",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via kiffinfalls; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312174970738049024",
       "name": "NF_? I'm Giving You the \"L\"",
       "added_by": "crawl",
@@ -18301,6 +18525,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-26T14:55:34+00:00",
       "note": "discovered at hop 1 via vanyote; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312180271675604992",
+      "name": "Dirty Dozen Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via studbub92; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312180340311195648",
@@ -19836,6 +20067,13 @@
       "note": "discovered at hop 1 via Redwards; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312197437359652864",
+      "name": "The Joe Flacco Dynasty League year 2",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Timmybhoy; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312197550865936384",
       "name": "BuiltToCowboy",
       "added_by": "crawl",
@@ -20534,6 +20772,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-23T15:40:32+00:00",
       "note": "discovered at hop 1 via vret1; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312206440353525760",
+      "name": "Flock Community 4",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via adamd16; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312206563355684864",
@@ -21367,6 +21612,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-16T15:16:46+00:00",
       "note": "discovered at hop 1 via Tagerin54; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312217694501609472",
+      "name": "DynastyNightmares ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312217945585246208",
@@ -25233,6 +25485,13 @@
       "note": "discovered at hop 1 via AzraEG; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312322177013391360",
+      "name": "Goated Hoes",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312322395851214848",
       "name": "Fantasy is Hell of a Drug $50",
       "added_by": "crawl",
@@ -25996,6 +26255,13 @@
       "note": "discovered at hop 1 via N1nJ4cH0p; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312403793068961792",
+      "name": "The Dynasty Masters ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Timmybhoy; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312410298698723328",
       "name": "SPARTA",
       "added_by": "crawl",
@@ -26465,6 +26731,13 @@
       "note": "discovered at hop 1 via afeola33; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312459450493186048",
+      "name": "GDL Part 1 (year 6) \ud83c\udfc8",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312459470789423104",
       "name": "Yinzer Dynasty V",
       "added_by": "crawl",
@@ -26696,6 +26969,13 @@
       "note": "discovered at hop 1 via atmjedi725; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312469068673998848",
+      "name": "GDL Part 2 (year 6)\ud83c\udfc8",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312470102431510528",
       "name": "Killers",
       "added_by": "crawl",
@@ -26724,11 +27004,32 @@
       "note": "discovered at hop 1 via IvanAllStars; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312470480162164736",
+      "name": "Catch the light!",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312470739558871040",
+      "name": "Die Nasty 2.0",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312470894387408896",
       "name": "The Dynasty League IV",
       "added_by": "crawl",
       "added_at": "2026-10-28T17:01:55+00:00",
       "note": "discovered at hop 1 via Andy09; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312471110477975552",
+      "name": "OCD (Obsessive Compulsive Dynasty)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312471170443911168",
@@ -26750,6 +27051,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-30T16:58:19+00:00",
       "note": "discovered at hop 1 via MattT90; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312471309199900672",
+      "name": "Light on Tights",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312471332406968320",
@@ -26829,11 +27137,25 @@
       "note": "discovered at hop 1 via YorkshireBills; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312473905339850752",
+      "name": "GDL 3 TE Advocates (year 6) \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f\ud83c\udde9\ud83c\uddea\ud83c\uddfa\ud83c\uddf2",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312474318524907520",
       "name": "Party Pub \ud83c\udf7bPeeps SF Dynasty ",
       "added_by": "crawl",
       "added_at": "2026-10-20T19:48:59+00:00",
       "note": "discovered at hop 1 via colton11; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312474443544526848",
+      "name": "That Other League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312474454634287104",
@@ -26932,6 +27254,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-14T02:22:53+00:00",
       "note": "discovered at hop 1 via TrumpsEpicFury; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312476915805720576",
+      "name": "Sunday Morning GM's",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via TheGoodDoc08; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312476922126536704",
@@ -27578,6 +27907,13 @@
       "note": "discovered at hop 1 via LegionofBO0M; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312493641465360384",
+      "name": "Hoboken Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312493679578988544",
       "name": "Gridiron Legends",
       "added_by": "crawl",
@@ -27800,6 +28136,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-02T13:28:47+00:00",
       "note": "discovered at hop 1 via Metrunners; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312498580342185984",
+      "name": "GDL 5 Masterclass50 \u2b50 (year 5)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312498719156871168",
@@ -28670,6 +29013,20 @@
       "note": "discovered at hop 1 via MuellerReport; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312516872305938432",
+      "name": "GDL 6 Pulp Fiction \ud83c\udf54\ud83d\udcb0 ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312517037297254400",
+      "name": "Hard Pass \ud83d\udc4e\ud83d\udc4e",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312517197830062080",
       "name": "We Dem Boyz",
       "added_by": "crawl",
@@ -28703,6 +29060,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-21T20:21:57+00:00",
       "note": "discovered at hop 1 via FireWWM; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312518463931035648",
+      "name": "GDL 7 Route 66 \ud83c\udf04 (year 5)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312518474404216832",
@@ -29118,6 +29482,13 @@
       "note": "discovered at hop 1 via jlee3485; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312526782737436672",
+      "name": "GDL 9 The Empire (year 4) \ud83d\udc51",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312526789444136960",
       "name": "61A \ud83c\udfaa",
       "added_by": "crawl",
@@ -29263,6 +29634,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-01T17:18:44+00:00",
       "note": "discovered at hop 1 via rytay; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312530109575462912",
+      "name": "GDL 10 The last ride (year 4) \ud83c\udfc1",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312530139606691840",
@@ -29762,11 +30140,25 @@
       "note": "discovered at hop 1 via RagnarXLothbrok; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312541515196686336",
+      "name": "Dezeys WTA dynasty ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312541582896947200",
       "name": "Deep Flex Dynasty",
       "added_by": "crawl",
       "added_at": "2026-11-28T18:42:35+00:00",
       "note": "discovered at hop 1 via BmoreRavens74; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312541686382993408",
+      "name": "PNW Dynasty league",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312541734915276800",
@@ -29998,6 +30390,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-22T11:27:25+00:00",
       "note": "discovered at hop 1 via jgng; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312545776139776000",
+      "name": "Fourth and Inches ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Timmybhoy; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312545828509876224",
@@ -31358,6 +31757,13 @@
       "note": "discovered at hop 1 via DuckHammer; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312587002272555008",
+      "name": "GDL 11  / $75 Empire (year 3)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312587021650255872",
       "name": "Blood, Sweat and Beers",
       "added_by": "crawl",
@@ -32695,6 +33101,13 @@
       "note": "discovered at hop 1 via cbladen1; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312628676960993280",
+      "name": "The Fkn Catalina Wine Mixer",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312629061243146240",
       "name": "T Lew\u2019s All-Star Crew",
       "added_by": "crawl",
@@ -32777,6 +33190,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-19T19:23:42+00:00",
       "note": "discovered at hop 1 via ksieracki; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312632970070224896",
+      "name": "GDL 13 \u2694\ufe0f\ud83d\udeb7",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312633169064771584",
@@ -38435,6 +38855,13 @@
       "note": "discovered at hop 1 via CockLesnar69; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312928185272262656",
+      "name": "The Good Doc Invitational",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via TheGoodDoc08; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312928191920222208",
       "name": "Big Adventure",
       "added_by": "crawl",
@@ -38995,6 +39422,13 @@
       "note": "discovered at hop 1 via titanball35; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312952761041571840",
+      "name": "Just The Boys",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312953061450207232",
       "name": "Another Day Another BB League",
       "added_by": "crawl",
@@ -39380,6 +39814,13 @@
       "note": "discovered at hop 1 via JoPaKu15; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1312971017202724864",
+      "name": "EA$Y \ud83d\udcb8",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1312971066955567104",
       "name": "Flying Basset",
       "added_by": "crawl",
@@ -39588,6 +40029,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-18T14:21:17+00:00",
       "note": "discovered at hop 1 via Tbagger808; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1312978793916272641",
+      "name": "Q\u1d58\u2071\u1d9c\u1d4f\u02e2\u1d57\u02b3\u2071\u1d4f\u1d49",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1312978960216264704",
@@ -43972,6 +44420,13 @@
       "note": "discovered at hop 1 via Johnny_Football; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1313267561583869952",
+      "name": "Dynasty Bros",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via straightedge; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1313267643024683008",
       "name": "Hail Mary!! $100 2026",
       "added_by": "crawl",
@@ -44602,6 +45057,13 @@
       "note": "discovered at hop 1 via afernanb23; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1313296593809608704",
+      "name": "GDL 15 From Dusk till Dawn \ud83d\udde1",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1313296595768332288",
       "name": "DYNASTY ABOVE ALL",
       "added_by": "crawl",
@@ -44733,6 +45195,20 @@
       "added_by": "crawl",
       "added_at": "2026-10-04T15:42:17+00:00",
       "note": "discovered at hop 1 via MayhemsElite; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313305405287309312",
+      "name": "The Swifties",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313305472693981184",
+      "name": "Batavia's Best Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
     },
     {
       "league_id": "1313305763615105024",
@@ -45204,6 +45680,13 @@
       "note": "discovered at hop 1 via OFFS1DE; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1313331435364446208",
+      "name": "The Gridiron Gauntlet",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1313331476040785920",
       "name": "$$ Boredom = fantasy football time",
       "added_by": "crawl",
@@ -45491,6 +45974,13 @@
       "note": "discovered at hop 1 via astarr2; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1313347850360332288",
+      "name": "LIFE: League of Imaginary Football Experts",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1313348009525796864",
       "name": "The Last One Dynasty League ",
       "added_by": "crawl",
@@ -45566,6 +46056,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-21T17:45:05+00:00",
       "note": "discovered at hop 2 via brianoleary5; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313354892370264064",
+      "name": "Deathwatch",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via TheGoodDoc08; Sleeper settings.type == 2"
     },
     {
       "league_id": "1313354928583901184",
@@ -46021,6 +46518,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-31T15:59:07+00:00",
       "note": "discovered at hop 1 via Zikry; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313384146470465536",
+      "name": "This league is last",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1313384265643216896",
@@ -46863,6 +47367,13 @@
       "note": "discovered at hop 1 via iLoveHowie; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1313544921507971072",
+      "name": "The Ceiling is the Roof League ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via scottiegbuckets; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1313545659986481152",
       "name": "F1 Grand Prix Dynasty ",
       "added_by": "crawl",
@@ -47372,6 +47883,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-03T18:16:45+00:00",
       "note": "discovered at hop 1 via TeachC3; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313586842171363328",
+      "name": "GDL 16 \ud83e\udea6The Serious League \ud83e\udea6",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1313587080630140928",
@@ -49747,11 +50265,25 @@
       "note": "discovered at hop 1 via vk23; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1313749540632805376",
+      "name": "Sweet 16 DyNasty $50 ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via BaileyStroz; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1313750746386149376",
       "name": "Keyboard Booger Eaters",
       "added_by": "crawl",
       "added_at": "2026-11-19T19:23:42+00:00",
       "note": "discovered at hop 1 via BlooMitten; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313751191896743936",
+      "name": "Dynamic Defensive Dynasty Division",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via BaileyStroz; Sleeper settings.type == 2"
     },
     {
       "league_id": "1313752581704536064",
@@ -49773,6 +50305,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-13T20:57:54+00:00",
       "note": "discovered at hop 1 via Ktob; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313753617596964864",
+      "name": "Sunday Funday League $50",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via BaileyStroz; Sleeper settings.type == 2"
     },
     {
       "league_id": "1313754620689920000",
@@ -49859,6 +50398,13 @@
       "note": "discovered at hop 1 via jkap86; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1313763580146876416",
+      "name": "CornCob TV Presents: Dynasty $100",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via BaileyStroz; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1313764095631069184",
       "name": "Studs & Duds",
       "added_by": "crawl",
@@ -49927,6 +50473,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-18T19:16:30+00:00",
       "note": "discovered at hop 1 via mcary27; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1313771444533985280",
+      "name": "Dynasty- 3.19",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
     },
     {
       "league_id": "1313772131527430144",
@@ -51749,6 +52302,13 @@
       "note": "discovered at hop 1 via nickffl; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1314009370392027136",
+      "name": "$10 - DCN",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via TheGoodDoc08; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1314010623574540288",
       "name": "Ruler of Darkness",
       "added_by": "crawl",
@@ -52755,6 +53315,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-22T19:29:25+00:00",
       "note": "discovered at hop 1 via Tprice269; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1314085670356017152",
+      "name": "Mordor ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via BaileyStroz; Sleeper settings.type == 2"
     },
     {
       "league_id": "1314086972293140480",
@@ -54456,6 +55023,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-30T16:42:41+00:00",
       "note": "discovered at hop 1 via LegionofBO0M; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1314323489561276416",
+      "name": "Trust The Process (SF, BB, TEP)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ThatDudeMarlon; Sleeper settings.type == 2"
     },
     {
       "league_id": "1314323929866719232",
@@ -56397,6 +56971,13 @@
       "note": "discovered at hop 1 via JoPaKu15; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1314531535235338240",
+      "name": "Good v. Evil",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via BaileyStroz; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1314540563248214016",
       "name": "OGs n Parolees",
       "added_by": "crawl",
@@ -56577,6 +57158,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-01T17:18:44+00:00",
       "note": "discovered at hop 1 via fowphty; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1314597689563836416",
+      "name": "caught in a landslide ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Timmybhoy; Sleeper settings.type == 2"
     },
     {
       "league_id": "1314605428918738944",
@@ -58224,6 +58812,13 @@
       "note": "discovered at hop 1 via DynastyPJ; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1314758231167361024",
+      "name": "C2C Mid-Season League ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via mnelly; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1314758436172361728",
       "name": "Back to C2C",
       "added_by": "crawl",
@@ -58721,6 +59316,13 @@
       "note": "discovered at hop 1 via NizzyNate25; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1314792302723497984",
+      "name": "Dynasty Auction Noobs",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via mnelly; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1314792521699704832",
       "name": "French Gutter Pallets",
       "added_by": "crawl",
@@ -58929,6 +59531,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-28T18:42:35+00:00",
       "note": "discovered at hop 1 via kylehornacek; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1314808535363649536",
+      "name": "Bleacher/Akeley\u2019s Friends ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ThatDudeMarlon; Sleeper settings.type == 2"
     },
     {
       "league_id": "1314811071843815424",
@@ -61953,6 +62562,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-27T20:23:31+00:00",
       "note": "discovered at hop 1 via BDub883; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1315316439904694272",
+      "name": "\ud83d\udd37 SMAT-BOWL \ud83d\udd37",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
     },
     {
       "league_id": "1315316468014923776",
@@ -68735,6 +69351,13 @@
       "note": "discovered at hop 1 via IvanAllStars; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1316666997978722304",
+      "name": "Toasted Marshmellows ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via NewYorkVilla; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1316674732422082560",
       "name": "Real Famtasy GM IV",
       "added_by": "crawl",
@@ -69554,6 +70177,13 @@
       "note": "discovered at hop 1 via batmax; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1316913659657588736",
+      "name": "Coaches Nightmares \ud83d\udc79",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via theMB7; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1316914321795604480",
       "name": "That's What She Said",
       "added_by": "crawl",
@@ -69797,6 +70427,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-02T20:39:59+00:00",
       "note": "discovered at hop 1 via maxim; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1316972655756185600",
+      "name": "The League of Extraordinary Retards",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ChaseMyOwnTail; Sleeper settings.type == 2"
     },
     {
       "league_id": "1316977500127006720",
@@ -70275,6 +70912,13 @@
       "note": "discovered at hop 1 via oliverpgold; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1317196780655353856",
+      "name": "Chicken Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via theMB7; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1317197308114255872",
       "name": "Dynasty of Dreams",
       "added_by": "crawl",
@@ -70478,11 +71122,25 @@
       "note": "discovered at hop 1 via Pro28RosterSpot; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1317218115418869760",
+      "name": "Obscurity Be Damned!",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1317218407526961152",
       "name": "No Name Needed ",
       "added_by": "crawl",
       "added_at": "2026-09-21T20:21:57+00:00",
       "note": "discovered at hop 1 via SS0305; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1317218659407495168",
+      "name": "Heroes vs Villains",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1317220056655998976",
@@ -73096,6 +73754,13 @@
       "note": "discovered at hop 1 via Lord_Snow; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1318257952951406592",
+      "name": "Viva La Mafia Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1318264889696845824",
       "name": "Madden Road House",
       "added_by": "crawl",
@@ -74396,6 +75061,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-27T15:33:35+00:00",
       "note": "discovered at hop 1 via BarterMan; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1318763541628481536",
+      "name": "League of Legends 2.0",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ccole12; Sleeper settings.type == 2"
     },
     {
       "league_id": "1318766923130892288",
@@ -75805,6 +76477,13 @@
       "note": "discovered at hop 1 via CockLesnar69; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1319553518582910976",
+      "name": "Bonus PPR",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1319568202929274880",
       "name": "The League ",
       "added_by": "crawl",
@@ -76216,6 +76895,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-04T18:30:41+00:00",
       "note": "discovered at hop 1 via Derrty1187; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1319827592110411776",
+      "name": "FFL",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1319831157205921792",
@@ -77408,6 +78094,20 @@
       "note": "discovered at hop 1 via JMW1519; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1320577352639451136",
+      "name": "Band of Brothers ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Hotstew; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1320578458979414016",
+      "name": "Got Me Feeling Nicey",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1320578498548490240",
       "name": "BB Degens",
       "added_by": "crawl",
@@ -78351,6 +79051,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-10T01:19:43+00:00",
       "note": "discovered at hop 1 via xxDUPIETHEGREAT; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1321196060982411264",
+      "name": "Flock Community 5",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via adamd16; Sleeper settings.type == 2"
     },
     {
       "league_id": "1321196670335082496",
@@ -79445,6 +80152,13 @@
       "note": "discovered at hop 1 via TonyDV; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1321984642022150144",
+      "name": "CIVIL WAR",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1321986908972154880",
       "name": "Drinkin Dynasty",
       "added_by": "crawl",
@@ -79597,6 +80311,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-30T23:57:31+00:00",
       "note": "discovered at hop 1 via HOBOHAT; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1322091607352168448",
+      "name": "MVMT_Dynasty_Est.2025",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via MikeVerzani; Sleeper settings.type == 2"
     },
     {
       "league_id": "1322092973776736256",
@@ -80136,6 +80857,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-13T20:57:54+00:00",
       "note": "discovered at hop 1 via CurtisG15; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1322673457397243904",
+      "name": "Duck Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Hotstew; Sleeper settings.type == 2"
     },
     {
       "league_id": "1322676479967895552",
@@ -81424,6 +82152,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-06T19:05:33+00:00",
       "note": "discovered at hop 1 via Vikings4ever; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1323845733631135744",
+      "name": "C2C Redux",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via mnelly; Sleeper settings.type == 2"
     },
     {
       "league_id": "1323845762596995072",
@@ -83953,6 +84688,13 @@
       "note": "discovered at hop 1 via Smitty2016; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1326544269699211264",
+      "name": "Any Given Sunday ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via KingCunning; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1326563633257250816",
       "name": "Nordberg Memorial Dynasty League",
       "added_by": "crawl",
@@ -84000,6 +84742,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-28T18:42:35+00:00",
       "note": "discovered at hop 1 via crmcniel; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1326584205424988160",
+      "name": "Zekeiel 25:17",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Shadynasty610; Sleeper settings.type == 2"
     },
     {
       "league_id": "1326585278202146816",
@@ -84238,6 +84987,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-22T11:36:14+00:00",
       "note": "discovered at hop 1 via GurleyLeep; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1326641272856809472",
+      "name": "Post Pandemic Fantasy Football League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via KingCunning; Sleeper settings.type == 2"
     },
     {
       "league_id": "1326642454513860608",
@@ -85374,6 +86130,13 @@
       "note": "discovered at hop 1 via PaulPatterson; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1327348044223492096",
+      "name": "Liga Dynasty 2025-2030",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ConsultorFF; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1327348536597041152",
       "name": "FISTING JOE DYNASTY PRESENTED BY FIST-U",
       "added_by": "crawl",
@@ -85610,6 +86373,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-16T07:37:24+00:00",
       "note": "discovered at hop 1 via tbialec; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1327447316696698880",
+      "name": "Dynasty \ud83c\udfc8 (3) (2.0)",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ThatDudeMarlon; Sleeper settings.type == 2"
     },
     {
       "league_id": "1327453714117566464",
@@ -86247,6 +87017,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-11T16:35:36+00:00",
       "note": "discovered at hop 1 via ZVD; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1328160512164257792",
+      "name": "Out of your League League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via theMB7; Sleeper settings.type == 2"
     },
     {
       "league_id": "1328177675960877056",
@@ -87565,6 +88342,13 @@
       "note": "discovered at hop 1 via BigBadBootyDddy; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1329318068047847424",
+      "name": "Bored Sluts Who Love Fantasy Football",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via CurtisHenry24; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1329326334408663040",
       "name": "Taco Corp Dynasty League",
       "added_by": "crawl",
@@ -88818,6 +89602,13 @@
       "note": "discovered at hop 1 via severts25; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1330457779273482240",
+      "name": "The Athletic Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via sorci; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1330499939976880128",
       "name": "The Odin Invitational ",
       "added_by": "crawl",
@@ -89194,6 +89985,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-01T17:01:57+00:00",
       "note": "discovered at hop 1 via AMAJZNER; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1330875856368697344",
+      "name": "TGECFL ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via NewYorkVilla; Sleeper settings.type == 2"
     },
     {
       "league_id": "1330919222359883776",
@@ -90932,6 +91730,13 @@
       "note": "discovered at hop 2 via FFMatt; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1332483756841267200",
+      "name": "12 Ugly Dudes ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Hotstew; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1332483939322855424",
       "name": "The Brotherhood of Mutants",
       "added_by": "crawl",
@@ -91618,6 +92423,13 @@
       "note": "discovered at hop 1 via egil; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1333283891418501120",
+      "name": "Dyno Degens 01",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via mnelly; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1333288435158388736",
       "name": "Super sunday draft $25",
       "added_by": "crawl",
@@ -91714,6 +92526,13 @@
       "added_by": "crawl",
       "added_at": "2026-09-22T11:36:14+00:00",
       "note": "discovered at hop 1 via GurleyLeep; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1333380372511088640",
+      "name": "Happy Monkey Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via theMB7; Sleeper settings.type == 2"
     },
     {
       "league_id": "1333421452971491328",
@@ -92099,6 +92918,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-10T18:30:30+00:00",
       "note": "discovered at hop 1 via ag418; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1333863243088691200",
+      "name": "Otra Liga M\u00e1s de Fantasy",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via abeorleguie; Sleeper settings.type == 2"
     },
     {
       "league_id": "1333886192420134912",
@@ -92519,6 +93345,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-13T20:57:54+00:00",
       "note": "discovered at hop 1 via ProbablyNotWill; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1334315263411118080",
+      "name": "Dynasty Highlander",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via TheGoodDoc08; Sleeper settings.type == 2"
     },
     {
       "league_id": "1334316553767780352",
@@ -93058,6 +93891,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-26T17:09:46+00:00",
       "note": "discovered at hop 1 via mjmay23; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1334970102889578496",
+      "name": "Game of inches\ud83e\udef1\ud83c\udffc\u200d\ud83e\udef2\ud83c\udfff",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via michaelrat; Sleeper settings.type == 2"
     },
     {
       "league_id": "1334970661138878464",
@@ -93606,6 +94446,13 @@
       "note": "discovered at hop 1 via bigc245; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1335454216566636544",
+      "name": "Degen Legion",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via christopheredwards; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1335456587300495360",
       "name": "Fantasy Fortress",
       "added_by": "crawl",
@@ -93751,6 +94598,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-15T17:36:28+00:00",
       "note": "discovered at hop 1 via OMARI0N; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1335672953559347200",
+      "name": "Euro - States ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via NewYorkVilla; Sleeper settings.type == 2"
     },
     {
       "league_id": "1335689928545153024",
@@ -94516,6 +95370,13 @@
       "note": "discovered at hop 1 via corporation24; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1336388544221962240",
+      "name": "DynastyCouncil",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1336390214242824192",
       "name": "The League of Extraordinary Degenerates",
       "added_by": "crawl",
@@ -95081,6 +95942,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-17T19:40:02+00:00",
       "note": "discovered at hop 1 via RunBenRun; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1336820939186262016",
+      "name": "Euro Devy 4",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Timmybhoy; Sleeper settings.type == 2"
     },
     {
       "league_id": "1336822481364725760",
@@ -96994,6 +97862,13 @@
       "note": "discovered at hop 1 via RaidersSean; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1338913865454325760",
+      "name": "BDGE Dynasty 115 ",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via NewYorkVilla; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1338915404268978176",
       "name": "We All Float Down Here ",
       "added_by": "crawl",
@@ -98254,6 +99129,13 @@
       "note": "discovered at hop 1 via FILA30; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1340848601747685376",
+      "name": "\u2022 DYNO BB \u2022",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ThatDudeMarlon; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1340873659392208896",
       "name": "Survival Of The Littest 3",
       "added_by": "crawl",
@@ -99325,6 +100207,13 @@
       "note": "discovered at hop 1 via SS0305; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1342727506905542656",
+      "name": "English Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via xjgallagher; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1342736811578908672",
       "name": "Your Typical Covid League",
       "added_by": "crawl",
@@ -99351,6 +100240,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-02T13:28:47+00:00",
       "note": "discovered at hop 1 via Metrunners; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1342910285538676736",
+      "name": "International Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via theMB7; Sleeper settings.type == 2"
     },
     {
       "league_id": "1342911434991894528",
@@ -100277,6 +101173,13 @@
       "note": "discovered at hop 1 via MrCatchUp; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1344715971163598848",
+      "name": "Tiddies n Tuddies \ud83c\udfc8",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via Hotstew; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1344727114305245184",
       "name": "The 1QB Classic",
       "added_by": "crawl",
@@ -100606,6 +101509,13 @@
       "note": "discovered at hop 1 via jgng; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1345143050581585920",
+      "name": "Tomcat Dynasty League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via scottiegbuckets; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1345154335796899840",
       "name": "Fantasy Degens - Ruby Tangerine ",
       "added_by": "crawl",
@@ -100765,6 +101675,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-31T15:59:07+00:00",
       "note": "discovered at hop 1 via DynastyDrive; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1345482093093736448",
+      "name": "\u201cWe need help\u201d league",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via NewYorkVilla; Sleeper settings.type == 2"
     },
     {
       "league_id": "1345485089185746944",
@@ -101101,6 +102018,13 @@
       "added_by": "crawl",
       "added_at": "2026-10-05T19:32:58+00:00",
       "note": "discovered at hop 1 via Chmura22; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1346157421743075328",
+      "name": "Massive ballz, Small Cock",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via KingCunning; Sleeper settings.type == 2"
     },
     {
       "league_id": "1346170707830120448",
@@ -106073,6 +106997,13 @@
       "note": "discovered at hop 1 via MPStr8flexin33; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1354566959592660992",
+      "name": "Los 10 Cl\u00e1sicos",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via abeorleguie; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1354577838765793280",
       "name": "Dynasty 11",
       "added_by": "crawl",
@@ -107900,6 +108831,13 @@
       "note": "discovered at hop 1 via WhoopYoHead; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1358195012466126848",
+      "name": "\ud83d\udc51 7even ELITE Dynasty [est. 2026]",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via modusoperandy; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1358205562910679040",
       "name": "Orkney Dynasty #1 Bestball $20",
       "added_by": "crawl",
@@ -107919,6 +108857,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-03T21:26:27+00:00",
       "note": "discovered at hop 1 via FFGuitarist; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1358227212263772160",
+      "name": "Swindlers Anonymous",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via sorci; Sleeper settings.type == 2"
     },
     {
       "league_id": "1358245697429708800",
@@ -108787,6 +109732,20 @@
       "added_by": "crawl",
       "added_at": "2026-12-02T13:28:47+00:00",
       "note": "discovered at hop 1 via Metrunners; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1360220099713175552",
+      "name": "Best Ball Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via modusoperandy; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1360222069945536512",
+      "name": "Chungz",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via modusoperandy; Sleeper settings.type == 2"
     },
     {
       "league_id": "1360296987747950592",
@@ -109951,11 +110910,32 @@
       "note": "discovered at hop 1 via rsankar6; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1362885383779549184",
+      "name": "irresponsible rebuilders",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via adamd16; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1362889940047794176",
       "name": "\ud83d\udcb0WTF happened? $50",
       "added_by": "crawl",
       "added_at": "2026-09-21T20:21:57+00:00",
       "note": "discovered at hop 1 via lewishall; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1362893758479228928",
+      "name": "the mini coop",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via adamd16; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1362895759225151488",
+      "name": "chicken or the Coop?",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via adamd16; Sleeper settings.type == 2"
     },
     {
       "league_id": "1362900133120847872",
@@ -110980,6 +111960,13 @@
       "note": "discovered at hop 1 via blumie7; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1365801003001057280",
+      "name": "Cowabunga \ud83d\udc22",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via abeorleguie; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1365821533934596096",
       "name": "Welcome to Wendy\u2019s Carvers",
       "added_by": "crawl",
@@ -111314,6 +112301,20 @@
       "added_by": "crawl",
       "added_at": "2026-10-14T15:44:40+00:00",
       "note": "discovered at hop 1 via joeyfootball88; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1366641173510246400",
+      "name": "Super Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via abeorleguie; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1366646732913410048",
+      "name": "TBD Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via abeorleguie; Sleeper settings.type == 2"
     },
     {
       "league_id": "1366655577412878336",
@@ -115271,6 +116272,13 @@
       "note": "discovered at hop 1 via DavisMattek; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1381793956282523649",
+      "name": "Big Hard Daddy League",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via LemonFresh; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1381807504727482368",
       "name": "\ud83d\udd05Red, White, and Blue 42",
       "added_by": "crawl",
@@ -115572,6 +116580,13 @@
       "note": "discovered at hop 1 via Newkirk20; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1383566797575290880",
+      "name": "Mugs and Drugs",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via scottiegbuckets; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1383570534217842688",
       "name": "$20 Dynasty League (Slow Draft)",
       "added_by": "crawl",
@@ -115815,6 +116830,13 @@
       "added_by": "crawl",
       "added_at": "2026-11-21T17:54:06+00:00",
       "note": "discovered at hop 1 via bsmitty9; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1384328626505261056",
+      "name": "Dy-Nastee 3",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via MikeVerzani; Sleeper settings.type == 2"
     },
     {
       "league_id": "1384348737706409984",
@@ -117791,6 +118813,13 @@
       "note": "discovered at hop 1 via bryanking221; Sleeper settings.type == 2"
     },
     {
+      "league_id": "1389725317039403008",
+      "name": "#JojeBowl Armageddon",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via ConsultorFF; Sleeper settings.type == 2"
+    },
+    {
       "league_id": "1389725583109263360",
       "name": "Pu\u00f1etones Dynasty",
       "added_by": "crawl",
@@ -117838,6 +118867,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-17T17:06:54+00:00",
       "note": "discovered at hop 1 via ChrisD24; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1389735510863286272",
+      "name": "La Junta Importante",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via abeorleguie; Sleeper settings.type == 2"
     },
     {
       "league_id": "1389736658236092416",
@@ -117901,6 +118937,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-17T17:06:54+00:00",
       "note": "discovered at hop 1 via BakJ12; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1389754572246913024",
+      "name": "Ultra Dynasty",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via abeorleguie; Sleeper settings.type == 2"
     },
     {
       "league_id": "1389762946460041216",
@@ -120848,6 +121891,13 @@
       "added_by": "crawl",
       "added_at": "2026-12-15T08:20:18+00:00",
       "note": "discovered at hop 1 via Tmill85; Sleeper settings.type == 2"
+    },
+    {
+      "league_id": "1403411976968765440",
+      "name": "Wfb dynasty ledgends probowl",
+      "added_by": "crawl",
+      "added_at": "2026-12-18T16:38:45+00:00",
+      "note": "discovered at hop 1 via michaelrat; Sleeper settings.type == 2"
     },
     {
       "league_id": "1403460593578500096",
