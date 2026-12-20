@@ -16,8 +16,8 @@
     "100 searches asking the same question again."
   ],
   "version": 1,
-  "updated_at": "2026-12-19T15:45:25.597415+00:00",
-  "entry_count": 4170,
+  "updated_at": "2026-12-20T16:02:15.709721+00:00",
+  "entry_count": 4210,
   "entries": {
     "2026:10:1011": {
       "searched_at": "2026-11-20T19:03:00.406146+00:00",
@@ -6189,6 +6189,16 @@
       "video_ids": [],
       "query": "A.T. Perry week 14 2026 highlights"
     },
+    "2026:14:10957": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adetomiwa Adebawore week 14 2026 highlights"
+    },
+    "2026:14:11065": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Martinez week 14 2026 highlights"
+    },
     "2026:14:11074": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
@@ -6209,6 +6219,11 @@
       "video_ids": [],
       "query": "Adam Plant week 14 2026 highlights"
     },
+    "2026:14:11484": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Frye week 14 2026 highlights"
+    },
     "2026:14:11492": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
@@ -6219,10 +6234,20 @@
       "video_ids": [],
       "query": "Aaron Dykes week 14 2026 highlights"
     },
+    "2026:14:1165": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrien Robinson week 14 2026 highlights"
+    },
     "2026:14:1168": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
       "query": "Adam Gettis week 14 2026 highlights"
+    },
+    "2026:14:11722": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adisa Isaac week 14 2026 highlights"
     },
     "2026:14:120": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
@@ -6254,10 +6279,30 @@
       "video_ids": [],
       "query": "Russell Wilson week 14 2026 highlights"
     },
+    "2026:14:12361": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Aeneas Dennis week 14 2026 highlights"
+    },
     "2026:14:12574": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
       "query": "Abdul Carter week 14 2026 highlights"
+    },
+    "2026:14:12696": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Aeneas Peebles week 14 2026 highlights"
+    },
+    "2026:14:12867": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Addison West week 14 2026 highlights"
+    },
+    "2026:14:13104": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adin Huntington week 14 2026 highlights"
     },
     "2026:14:13148": {
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
@@ -6273,6 +6318,16 @@
       "searched_at": "2026-12-17T17:09:18.432749+00:00",
       "video_ids": [],
       "query": "Aaron Anderson week 14 2026 highlights"
+    },
+    "2026:14:13383": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ahmad Moten week 14 2026 highlights"
+    },
+    "2026:14:13384": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "A.J. Haulcy week 14 2026 highlights"
     },
     "2026:14:1352": {
       "searched_at": "2026-12-16T05:01:20.599515+00:00",
@@ -6303,6 +6358,11 @@
       "searched_at": "2026-12-17T17:09:18.432749+00:00",
       "video_ids": [],
       "query": "Aamaris Brown week 14 2026 highlights"
+    },
+    "2026:14:13777": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ademola Faleye week 14 2026 highlights"
     },
     "2026:14:1426": {
       "searched_at": "2026-12-15T08:23:27.692042+00:00",
@@ -6371,6 +6431,13 @@
       ],
       "query": "Jimmy Garoppolo week 14 2026 highlights"
     },
+    "2026:14:184": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [
+        "iilwrlEPwPw"
+      ],
+      "query": "Adrian Peterson week 14 2026 highlights"
+    },
     "2026:14:19": {
       "searched_at": "2026-12-15T08:23:27.692042+00:00",
       "video_ids": [
@@ -6418,10 +6485,20 @@
       "video_ids": [],
       "query": "Davante Adams week 14 2026 highlights"
     },
+    "2026:14:2139": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Hubbard week 14 2026 highlights"
+    },
     "2026:14:2152": {
       "searched_at": "2026-12-15T08:23:27.692042+00:00",
       "video_ids": [],
       "query": "Teddy Bridgewater week 14 2026 highlights"
+    },
+    "2026:14:2190": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adarius Taylor week 14 2026 highlights"
     },
     "2026:14:2197": {
       "searched_at": "2026-12-16T05:01:20.599515+00:00",
@@ -6439,6 +6516,11 @@
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
       "video_ids": [],
       "query": "Aaron Lynch week 14 2026 highlights"
+    },
+    "2026:14:2287": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Phillips week 14 2026 highlights"
     },
     "2026:14:2306": {
       "searched_at": "2026-12-15T08:23:27.692042+00:00",
@@ -6491,6 +6573,11 @@
       "searched_at": "2026-12-16T05:01:20.599515+00:00",
       "video_ids": [],
       "query": "Jamison Crowder week 14 2026 highlights"
+    },
+    "2026:14:2445": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Amos week 14 2026 highlights"
     },
     "2026:14:2446": {
       "searched_at": "2026-12-16T20:14:29.293449+00:00",
@@ -6572,6 +6659,11 @@
       "video_ids": [],
       "query": "Adam Humphries week 14 2026 highlights"
     },
+    "2026:14:2929": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Coxson week 14 2026 highlights"
+    },
     "2026:14:3033": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
@@ -6631,6 +6723,11 @@
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
       "query": "Adam Gotsis week 14 2026 highlights"
+    },
+    "2026:14:3249": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adolphus Washington week 14 2026 highlights"
     },
     "2026:14:3257": {
       "searched_at": "2026-12-15T08:23:27.692042+00:00",
@@ -6704,6 +6801,11 @@
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
       "video_ids": [],
       "query": "Aaron Green week 14 2026 highlights"
+    },
+    "2026:14:3534": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian McDonald week 14 2026 highlights"
     },
     "2026:14:3590": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
@@ -6811,6 +6913,11 @@
       "video_ids": [],
       "query": "Mike Williams week 14 2026 highlights"
     },
+    "2026:14:4078": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adoree' Jackson week 14 2026 highlights"
+    },
     "2026:14:4080": {
       "searched_at": "2026-12-16T05:01:20.599515+00:00",
       "video_ids": [],
@@ -6840,6 +6947,11 @@
       "searched_at": "2026-12-16T07:39:40.169515+00:00",
       "video_ids": [],
       "query": "D'Onta Foreman week 14 2026 highlights"
+    },
+    "2026:14:4124": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ahkello Witherspoon week 14 2026 highlights"
     },
     "2026:14:4127": {
       "searched_at": "2026-12-16T05:01:20.599515+00:00",
@@ -6921,6 +7033,11 @@
       "video_ids": [],
       "query": "David Moore week 14 2026 highlights"
     },
+    "2026:14:4277": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Colbert week 14 2026 highlights"
+    },
     "2026:14:4314": {
       "searched_at": "2026-12-16T07:39:40.169515+00:00",
       "video_ids": [],
@@ -6950,6 +7067,11 @@
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
       "video_ids": [],
       "query": "Aaron Peck week 14 2026 highlights"
+    },
+    "2026:14:44": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ahmad Brooks week 14 2026 highlights"
     },
     "2026:14:4415": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
@@ -7026,6 +7148,11 @@
       "video_ids": [],
       "query": "River Cracraft week 14 2026 highlights"
     },
+    "2026:14:4859": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ahmad Thomas week 14 2026 highlights"
+    },
     "2026:14:4881": {
       "searched_at": "2026-12-15T08:23:27.692042+00:00",
       "video_ids": [],
@@ -7035,6 +7162,11 @@
       "searched_at": "2026-12-17T17:09:18.432749+00:00",
       "video_ids": [],
       "query": "A.J. Hughes week 14 2026 highlights"
+    },
+    "2026:14:4929": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ahmad Fulwood week 14 2026 highlights"
     },
     "2026:14:4950": {
       "searched_at": "2026-12-15T08:23:27.692042+00:00",
@@ -7176,6 +7308,11 @@
       "video_ids": [],
       "query": "Logan Woodside week 14 2026 highlights"
     },
+    "2026:14:5129": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adonis Jennings week 14 2026 highlights"
+    },
     "2026:14:5134": {
       "searched_at": "2026-12-16T20:14:29.293449+00:00",
       "video_ids": [],
@@ -7236,6 +7373,11 @@
       "video_ids": [],
       "query": "Equanimeous St. Brown week 14 2026 highlights"
     },
+    "2026:14:5336": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ade Aruna week 14 2026 highlights"
+    },
     "2026:14:5347": {
       "searched_at": "2026-12-16T20:14:29.293449+00:00",
       "video_ids": [],
@@ -7276,6 +7418,16 @@
       "video_ids": [],
       "query": "Brandon Powell week 14 2026 highlights"
     },
+    "2026:14:5739": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Afolabi Laguda week 14 2026 highlights"
+    },
+    "2026:14:5767": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adonis Alexander week 14 2026 highlights"
+    },
     "2026:14:5772": {
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
       "video_ids": [],
@@ -7296,6 +7448,11 @@
       "video_ids": [],
       "query": "Malik Turner week 14 2026 highlights"
     },
+    "2026:14:5813": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adarius Taylor week 14 2026 highlights"
+    },
     "2026:14:5859": {
       "searched_at": "2026-12-17T17:09:18.432749+00:00",
       "video_ids": [],
@@ -7306,6 +7463,11 @@
       "video_ids": [],
       "query": "Aca'Cedric Ware week 14 2026 highlights"
     },
+    "2026:14:6228": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adarius Pickett week 14 2026 highlights"
+    },
     "2026:14:6242": {
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
       "video_ids": [],
@@ -7315,6 +7477,11 @@
       "searched_at": "2026-12-17T17:09:18.432749+00:00",
       "video_ids": [],
       "query": "A.J. Richardson week 14 2026 highlights"
+    },
+    "2026:14:6398": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ahmad Gooden week 14 2026 highlights"
     },
     "2026:14:6491": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
@@ -7396,6 +7563,11 @@
       "video_ids": [],
       "query": "Aaron Parker week 14 2026 highlights"
     },
+    "2026:14:7093": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Killins week 14 2026 highlights"
+    },
     "2026:14:7167": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
@@ -7410,6 +7582,11 @@
       "searched_at": "2026-12-17T17:09:18.432749+00:00",
       "video_ids": [],
       "query": "Aaron Brewer week 14 2026 highlights"
+    },
+    "2026:14:7480": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Magee week 14 2026 highlights"
     },
     "2026:14:7512": {
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
@@ -7431,10 +7608,25 @@
       "video_ids": [],
       "query": "Aaron Robinson week 14 2026 highlights"
     },
+    "2026:14:78": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ahmad Bradshaw week 14 2026 highlights"
+    },
+    "2026:14:7810": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Ade Ogundeji week 14 2026 highlights"
+    },
     "2026:14:7918": {
       "searched_at": "2026-12-17T17:09:18.432749+00:00",
       "video_ids": [],
       "query": "A.J. Rose week 14 2026 highlights"
+    },
+    "2026:14:7969": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Ealy week 14 2026 highlights"
     },
     "2026:14:800": {
       "searched_at": "2026-12-18T16:40:41.716397+00:00",
@@ -7503,6 +7695,11 @@
       "video_ids": [],
       "query": "Aaron Shampklin week 14 2026 highlights"
     },
+    "2026:14:8821": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adedayo Odeleye week 14 2026 highlights"
+    },
     "2026:14:8877": {
       "searched_at": "2026-12-19T15:45:25.597415+00:00",
       "video_ids": [],
@@ -7514,6 +7711,11 @@
         "dBQE6CPg3s0"
       ],
       "query": "Aaron Rodgers week 14 2026 highlights"
+    },
+    "2026:14:961": {
+      "searched_at": "2026-12-20T16:02:15.709721+00:00",
+      "video_ids": [],
+      "query": "Adrian Clayborn week 14 2026 highlights"
     },
     "2026:1:1166": {
       "searched_at": "2026-09-21T18:28:20.608070+00:00",
