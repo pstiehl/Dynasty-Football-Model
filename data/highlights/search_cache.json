@@ -16,8 +16,8 @@
     "100 searches asking the same question again."
   ],
   "version": 1,
-  "updated_at": "2026-12-24T17:39:20.184020+00:00",
-  "entry_count": 4410,
+  "updated_at": "2026-12-25T17:35:37.732360+00:00",
+  "entry_count": 4450,
   "entries": {
     "2026:10:1011": {
       "searched_at": "2026-11-20T19:03:00.406146+00:00",
@@ -7945,15 +7945,60 @@
       "video_ids": [],
       "query": "Adrian Clayborn week 14 2026 highlights"
     },
+    "2026:15:1011": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.Q. Shipley week 15 2026 highlights"
+    },
+    "2026:15:10863": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.T. Perry week 15 2026 highlights"
+    },
+    "2026:15:1122": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Brewer week 15 2026 highlights"
+    },
+    "2026:15:11548": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Dykes week 15 2026 highlights"
+    },
     "2026:15:1166": {
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
       "video_ids": [],
       "query": "Kirk Cousins week 15 2026 highlights"
     },
+    "2026:15:12049": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Beasley week 15 2026 highlights"
+    },
+    "2026:15:12060": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Casey week 15 2026 highlights"
+    },
+    "2026:15:12330": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Brule week 15 2026 highlights"
+    },
     "2026:15:1234": {
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
       "video_ids": [],
       "query": "Russell Wilson week 15 2026 highlights"
+    },
+    "2026:15:13309": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Anderson week 15 2026 highlights"
+    },
+    "2026:15:13384": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Haulcy week 15 2026 highlights"
     },
     "2026:15:1339": {
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
@@ -7964,6 +8009,21 @@
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
       "video_ids": [],
       "query": "Robert Woods week 15 2026 highlights"
+    },
+    "2026:15:1365": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Dobson week 15 2026 highlights"
+    },
+    "2026:15:13683": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aamil Wagner week 15 2026 highlights"
+    },
+    "2026:15:13740": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aamaris Brown week 15 2026 highlights"
     },
     "2026:15:1426": {
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
@@ -7981,6 +8041,11 @@
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
       "video_ids": [],
       "query": "Cordarrelle Patterson week 15 2026 highlights"
+    },
+    "2026:15:1547": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Klein week 15 2026 highlights"
     },
     "2026:15:1646": {
       "searched_at": "2026-12-24T17:39:20.184020+00:00",
@@ -8017,6 +8082,11 @@
       "video_ids": [],
       "query": "Joe Flacco week 15 2026 highlights"
     },
+    "2026:15:1982": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Colvin week 15 2026 highlights"
+    },
     "2026:15:1992": {
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
       "video_ids": [],
@@ -8048,6 +8118,11 @@
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
       "video_ids": [],
       "query": "Brandin Cooks week 15 2026 highlights"
+    },
+    "2026:15:2227": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Donald week 15 2026 highlights"
     },
     "2026:15:2306": {
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
@@ -8133,6 +8208,16 @@
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
       "video_ids": [],
       "query": "Trevor Siemian week 15 2026 highlights"
+    },
+    "2026:15:2558": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Tarpley week 15 2026 highlights"
+    },
+    "2026:15:261": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Hawk week 15 2026 highlights"
     },
     "2026:15:2711": {
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
@@ -8236,6 +8321,11 @@
       "video_ids": [],
       "query": "Jeff Driskel week 15 2026 highlights"
     },
+    "2026:15:3368": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Burbridge week 15 2026 highlights"
+    },
     "2026:15:3423": {
       "searched_at": "2026-12-23T17:50:07.501233+00:00",
       "video_ids": [],
@@ -8245,6 +8335,16 @@
       "searched_at": "2026-12-24T17:39:20.184020+00:00",
       "video_ids": [],
       "query": "Alex Erickson week 15 2026 highlights"
+    },
+    "2026:15:3758": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Hendy week 15 2026 highlights"
+    },
+    "2026:15:3844": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Epps week 15 2026 highlights"
     },
     "2026:15:3976": {
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
@@ -8451,6 +8551,11 @@
       "video_ids": [],
       "query": "Nick Mullens week 15 2026 highlights"
     },
+    "2026:15:4498": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aarion Penton week 15 2026 highlights"
+    },
     "2026:15:4574": {
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
       "video_ids": [],
@@ -8466,10 +8571,20 @@
       "video_ids": [],
       "query": "Austin Ekeler week 15 2026 highlights"
     },
+    "2026:15:4683": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Bailey week 15 2026 highlights"
+    },
     "2026:15:4718": {
       "searched_at": "2026-12-23T17:50:07.501233+00:00",
       "video_ids": [],
       "query": "Dare Ogunbowale week 15 2026 highlights"
+    },
+    "2026:15:4732": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Jefferson week 15 2026 highlights"
     },
     "2026:15:4854": {
       "searched_at": "2026-12-24T17:39:20.184020+00:00",
@@ -8485,6 +8600,11 @@
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
       "video_ids": [],
       "query": "Baker Mayfield week 15 2026 highlights"
+    },
+    "2026:15:4912": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Hughes week 15 2026 highlights"
     },
     "2026:15:4950": {
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
@@ -8641,6 +8761,16 @@
       "video_ids": [],
       "query": "Trent Sherfield week 15 2026 highlights"
     },
+    "2026:15:5160": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Howard week 15 2026 highlights"
+    },
+    "2026:15:5177": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Davis week 15 2026 highlights"
+    },
     "2026:15:5185": {
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
       "video_ids": [],
@@ -8691,6 +8821,16 @@
       "video_ids": [],
       "query": "Tanner Hudson week 15 2026 highlights"
     },
+    "2026:15:5656": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Evans week 15 2026 highlights"
+    },
+    "2026:15:5662": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Moore week 15 2026 highlights"
+    },
     "2026:15:5695": {
       "searched_at": "2026-12-24T17:39:20.184020+00:00",
       "video_ids": [],
@@ -8714,6 +8854,26 @@
       ],
       "query": "A.J. Brown week 15 2026 highlights"
     },
+    "2026:15:6373": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Richardson week 15 2026 highlights"
+    },
+    "2026:15:6544": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Adeoye week 15 2026 highlights"
+    },
+    "2026:15:6580": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.T. Hall week 15 2026 highlights"
+    },
+    "2026:15:6664": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Ouellette week 15 2026 highlights"
+    },
     "2026:15:6802": {
       "searched_at": "2026-12-24T17:39:20.184020+00:00",
       "video_ids": [],
@@ -8724,10 +8884,48 @@
       "video_ids": [],
       "query": "A.J. Dillon week 15 2026 highlights"
     },
+    "2026:15:6836": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [
+        "nQk8i4LfuGk",
+        "yeOT1ys4Atg"
+      ],
+      "query": "A.J. Terrell Jr. week 15 2026 highlights"
+    },
     "2026:15:6876": {
       "searched_at": "2026-12-24T17:39:20.184020+00:00",
       "video_ids": [],
       "query": "A.J. Green week 15 2026 highlights"
+    },
+    "2026:15:7074": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Hines week 15 2026 highlights"
+    },
+    "2026:15:7194": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Crawford week 15 2026 highlights"
+    },
+    "2026:15:7440": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Brewer week 15 2026 highlights"
+    },
+    "2026:15:7654": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Banks week 15 2026 highlights"
+    },
+    "2026:15:7918": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Rose week 15 2026 highlights"
+    },
+    "2026:15:8032": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "Aaron Donkor week 15 2026 highlights"
     },
     "2026:15:827": {
       "searched_at": "2026-12-22T21:18:08.222080+00:00",
@@ -8748,6 +8946,11 @@
       "searched_at": "2026-12-24T17:39:20.184020+00:00",
       "video_ids": [],
       "query": "A.J. Arcuri week 15 2026 highlights"
+    },
+    "2026:15:8719": {
+      "searched_at": "2026-12-25T17:35:37.732360+00:00",
+      "video_ids": [],
+      "query": "A.J. Thomas week 15 2026 highlights"
     },
     "2026:15:96": {
       "searched_at": "2026-12-22T17:57:47.333917+00:00",
