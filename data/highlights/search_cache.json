@@ -16,8 +16,8 @@
     "100 searches asking the same question again."
   ],
   "version": 1,
-  "updated_at": "2026-12-30T21:29:46.315760+00:00",
-  "entry_count": 4690,
+  "updated_at": "2026-12-31T18:30:58.094414+00:00",
+  "entry_count": 4730,
   "entries": {
     "2026:10:1011": {
       "searched_at": "2026-11-20T19:03:00.406146+00:00",
@@ -9607,6 +9607,11 @@
       "video_ids": [],
       "query": "Russell Wilson week 16 2026 highlights"
     },
+    "2026:16:13384": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Haulcy week 16 2026 highlights"
+    },
     "2026:16:1339": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [
@@ -9629,6 +9634,16 @@
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [],
       "query": "Cordarrelle Patterson week 16 2026 highlights"
+    },
+    "2026:16:1646": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Francis week 16 2026 highlights"
+    },
+    "2026:16:1674": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Bouye week 16 2026 highlights"
     },
     "2026:16:1689": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
@@ -9720,10 +9735,20 @@
       "video_ids": [],
       "query": "Nelson Agholor week 16 2026 highlights"
     },
+    "2026:16:2334": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Phillip Dorsett week 16 2026 highlights"
+    },
     "2026:16:2359": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [],
       "query": "Ameer Abdullah week 16 2026 highlights"
+    },
+    "2026:16:2372": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Cann week 16 2026 highlights"
     },
     "2026:16:2374": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
@@ -9740,6 +9765,11 @@
       "video_ids": [],
       "query": "Jamison Crowder week 16 2026 highlights"
     },
+    "2026:16:2446": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "MyCole Pruitt week 16 2026 highlights"
+    },
     "2026:16:2449": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
       "video_ids": [
@@ -9748,6 +9778,16 @@
       ],
       "query": "Stefon Diggs week 16 2026 highlights"
     },
+    "2026:16:2460": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "C.J. Uzomah week 16 2026 highlights"
+    },
+    "2026:16:2503": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Derby week 16 2026 highlights"
+    },
     "2026:16:2505": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [
@@ -9755,10 +9795,20 @@
       ],
       "query": "Darren Waller week 16 2026 highlights"
     },
+    "2026:16:2545": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Geoff Swaim week 16 2026 highlights"
+    },
     "2026:16:2549": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [],
       "query": "Trevor Siemian week 16 2026 highlights"
+    },
+    "2026:16:261": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Hawk week 16 2026 highlights"
     },
     "2026:16:2711": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
@@ -9817,10 +9867,20 @@
       ],
       "query": "Hunter Henry week 16 2026 highlights"
     },
+    "2026:16:3218": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A'Shawn Robinson week 16 2026 highlights"
+    },
     "2026:16:3225": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
       "video_ids": [],
       "query": "Tyler Boyd week 16 2026 highlights"
+    },
+    "2026:16:3258": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Nick Vannett week 16 2026 highlights"
     },
     "2026:16:3269": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
@@ -9844,15 +9904,35 @@
       "video_ids": [],
       "query": "Tyreek Hill week 16 2026 highlights"
     },
+    "2026:16:3357": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Brandon Allen week 16 2026 highlights"
+    },
+    "2026:16:3362": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Jeff Driskel week 16 2026 highlights"
+    },
     "2026:16:3423": {
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
       "query": "Robbie Chosen week 16 2026 highlights"
     },
+    "2026:16:3433": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Alex Erickson week 16 2026 highlights"
+    },
     "2026:16:3634": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [],
       "query": "Kalif Raymond week 16 2026 highlights"
+    },
+    "2026:16:3758": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Hendy week 16 2026 highlights"
     },
     "2026:16:3976": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
@@ -9964,12 +10044,27 @@
       "video_ids": [],
       "query": "Eric Saubert week 16 2026 highlights"
     },
+    "2026:16:4197": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Isaiah McKenzie week 16 2026 highlights"
+    },
+    "2026:16:4198": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Jamal Agnew week 16 2026 highlights"
+    },
     "2026:16:4217": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
       "video_ids": [
         "ffGPO-aYbw0"
       ],
       "query": "George Kittle week 16 2026 highlights"
+    },
+    "2026:16:4218": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Trent Taylor week 16 2026 highlights"
     },
     "2026:16:4219": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
@@ -9990,6 +10085,11 @@
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
       "query": "Johnny Mundt week 16 2026 highlights"
+    },
+    "2026:16:4319": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Zach Pascal week 16 2026 highlights"
     },
     "2026:16:4351": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
@@ -10073,6 +10173,14 @@
       "video_ids": [],
       "query": "Hayden Hurst week 16 2026 highlights"
     },
+    "2026:16:4983": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [
+        "uDxcX_kAaMU",
+        "9grCUJQ7vs0"
+      ],
+      "query": "DJ Moore week 16 2026 highlights"
+    },
     "2026:16:4988": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
       "video_ids": [],
@@ -10088,10 +10196,20 @@
       "video_ids": [],
       "query": "Mike Gesicki week 16 2026 highlights"
     },
+    "2026:16:5000": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Chase Edmonds week 16 2026 highlights"
+    },
     "2026:16:5001": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
       "video_ids": [],
       "query": "Dalton Schultz week 16 2026 highlights"
+    },
+    "2026:16:5008": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Durham Smythe week 16 2026 highlights"
     },
     "2026:16:5010": {
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
@@ -10125,6 +10243,11 @@
       "video_ids": [],
       "query": "Courtland Sutton week 16 2026 highlights"
     },
+    "2026:16:5046": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Royce Freeman week 16 2026 highlights"
+    },
     "2026:16:5076": {
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
@@ -10150,6 +10273,11 @@
       "video_ids": [],
       "query": "Ray-Ray McCloud week 16 2026 highlights"
     },
+    "2026:16:5101": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Deon Cain week 16 2026 highlights"
+    },
     "2026:16:5110": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [],
@@ -10159,6 +10287,11 @@
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
       "query": "Braxton Berrios week 16 2026 highlights"
+    },
+    "2026:16:5122": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Boston Scott week 16 2026 highlights"
     },
     "2026:16:5127": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
@@ -10170,6 +10303,11 @@
       "video_ids": [],
       "query": "Logan Woodside week 16 2026 highlights"
     },
+    "2026:16:5134": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Keith Kirkwood week 16 2026 highlights"
+    },
     "2026:16:5154": {
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
@@ -10179,6 +10317,11 @@
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
       "video_ids": [],
       "query": "Allen Lazard week 16 2026 highlights"
+    },
+    "2026:16:5209": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Mike Boone week 16 2026 highlights"
     },
     "2026:16:5248": {
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
@@ -10195,15 +10338,35 @@
       "video_ids": [],
       "query": "Jeff Wilson week 16 2026 highlights"
     },
+    "2026:16:5285": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Ross Dwelley week 16 2026 highlights"
+    },
+    "2026:16:5323": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Equanimeous St. Brown week 16 2026 highlights"
+    },
     "2026:16:5347": {
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
       "query": "Nyheim Miller-Hines week 16 2026 highlights"
     },
+    "2026:16:5374": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Justin Watson week 16 2026 highlights"
+    },
     "2026:16:5409": {
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
       "query": "Tanner Hudson week 16 2026 highlights"
+    },
+    "2026:16:5695": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "Brandon Powell week 16 2026 highlights"
     },
     "2026:16:5773": {
       "searched_at": "2026-12-29T22:03:23.087205+00:00",
@@ -10214,6 +10377,31 @@
       "searched_at": "2026-12-30T21:29:46.315760+00:00",
       "video_ids": [],
       "query": "Malik Turner week 16 2026 highlights"
+    },
+    "2026:16:5859": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Brown week 16 2026 highlights"
+    },
+    "2026:16:6802": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Epenesa week 16 2026 highlights"
+    },
+    "2026:16:6828": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Dillon week 16 2026 highlights"
+    },
+    "2026:16:6876": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Green week 16 2026 highlights"
+    },
+    "2026:16:7074": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Hines week 16 2026 highlights"
     },
     "2026:16:827": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
@@ -10226,6 +10414,21 @@
         "x47SnvK_v4M"
       ],
       "query": "Andy Dalton week 16 2026 highlights"
+    },
+    "2026:16:830": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Green week 16 2026 highlights"
+    },
+    "2026:16:8320": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.Hansford Hansford week 16 2026 highlights"
+    },
+    "2026:16:8505": {
+      "searched_at": "2026-12-31T18:30:58.094414+00:00",
+      "video_ids": [],
+      "query": "A.J. Arcuri week 16 2026 highlights"
     },
     "2026:16:96": {
       "searched_at": "2026-12-29T18:37:45.585939+00:00",
